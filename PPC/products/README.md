@@ -20,8 +20,8 @@ Not advertised yet, landing pages exist: overseas incorporation (USA, Singapore,
 - Account-wide changes (billing, tags, goals, Zoho rules, shared negative lists, shared audiences) go through the accounts project.
 - Every change is logged in the platform's `changelog.md` with the product named.
 
-## Project instructions to paste into each product project
-> This project runs Setindiabiz paid advertising for **<product>** on every platform. Repository: setbiz/setindiabiz-workspace. At the start of every thread read `PPC/playbook.md` and `PPC/products/<folder>/README.md`, then check live status through the connectors. Never create or activate campaigns, change budgets, or change Zoho without my explicit approval; build new campaigns paused. Log every change in the platform's `changelog.md`. Cite the Act, section, Rule or circular for any compliance statement and confirm it is the latest version. Keep `PPC/products/<folder>/README.md` up to date, because other projects cannot see this project's memory. Account-wide matters (billing, tags, Zoho lead routing) belong to the "PPC Accounts and tracking" project.
+## Project instructions
+The full instructions for each project, ready to paste, are in `PROJECT-INSTRUCTIONS.md`.
 
 ## Statuses in the notes
 All statuses are as recorded up to 29 Nov 2026 (ChatGPT Ads to 13 Dec) and were not re-checked live on 17 Dec. The first job in each new project is a live status check.
