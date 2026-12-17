@@ -27,7 +27,26 @@ _Handover written 17 Dec 2026. Statuses as recorded up to 29 Nov 2026 and not re
 - Copy in the owner's playbook says "₹1,999", "Filed in 24 Hours, Guaranteed", "50,000+ brands". These need a matching landing-page price and evidence first.
 - Government fee and timeline statements must be checked against the Trade Marks Rules, 2017 (First Schedule) and the Trade Marks Act, 1999 on the day.
 
+## International campaigns (decided 17 Dec 2026)
+The owner will advertise both scenarios below. Both stay in this project as separate campaign groups; neither gets its own project unless it earns a regular budget and separate sales handling.
+
+| | A. Foreign businesses registering in India | B. Indian clients filing abroad |
+|---|---|---|
+| Audience | Founders, brand owners and IP counsel outside India | Indian exporters, D2C brands, SaaS and Amazon global sellers |
+| Service | Indian trademark application through Setindiabiz as agent | Madrid Protocol international application, or a direct national filing (for example USA) |
+| Legal basis to check before copy | Trade Marks Act, 1999, s. 18 (application) and s. 154 (convention priority, 6 months); Trade Marks Rules, 2017 on an address for service in India (confirm the rule number) and the First Schedule fees | Trade Marks Act, 1999, Chapter IVA, ss. 36A to 36G (international applications with India as office of origin; needs an Indian basic application or registration); WIPO fee schedule in Swiss francs. For the USA, 37 CFR 2.11 requires a US-licensed attorney for foreign-domiciled applicants, so copy must not imply Setindiabiz files directly |
+| Campaign naming | `<Platform>_Leads_TrademarkIndia_<Geo>_<Audience>_<YYYYMM>` | `<Platform>_Leads_TrademarkIntl_India_<Audience>_<YYYYMM>` |
+| Landing page | Needs an English page for foreign applicants, with currency and time-zone-friendly contact; none exists yet | `/trademark-registration` does not cover this; a Madrid or USA page is needed. Existing draft: `google-ads/campaigns/chatgpt-18-trademark-usa-keywords-and-ads.md` |
+
+Rules for both:
+- Separate campaigns, budgets and ad schedules from the domestic SIB-02 work, so domestic results are not blurred.
+- Scenario A overlaps with India Entry (FDI) audiences. A lead who wants a company or subsidiary in India belongs to that project; agree shared exclusions with it.
+- Add a Zoho field or campaign tag that separates domestic, inbound and outbound trademark leads before launch (accounts project).
+- Foreign-geo Google search was expensive in Dec 2025 (Subsidiary CPCs above ₹2,500): exact and phrase match, capped bids, negatives attached.
+- Plan each with `/ppc-new-campaign`; build paused; owner approves.
+
 ## Open steps
 1. Switch the Meta ads from the V4 form back to Trademark V2 (planned 27 Nov, held because the account was unfunded).
 2. After 3 to 4 funded days, propose budget between Lookalike Broad and Lists.
 3. Owner's answer on a trademark-only Google plan (exact and phrase match, negative list attached).
+4. Plan the two international campaign groups (landing pages first).
