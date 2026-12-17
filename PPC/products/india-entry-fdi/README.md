@@ -1,6 +1,8 @@
 # India Entry (FDI): PPC handover
 
-_Handover written 17 Dec 2026. Statuses as recorded up to 29 Nov 2026 and not re-checked live. Read `../../playbook.md` first._
+_Handover written 17 Dec 2026. Statuses below re-checked live on 17 Dec 2026 (see `reports/2026-12-17-status-review.md`). Read `../../playbook.md` first._
+
+**Live check 17 Dec 2026:** no India Entry ad has spent since 26 Nov. Paid since 1 Nov: ₹20,498 (Meta), 2 Zoho leads, 1 quality lead, 0 won; cost per quality lead ₹20,498 (kill line ₹7,767). 1 of 2 paid leads has no Lead Status after 45 days.
 
 **Product:** Indian subsidiary registration, branch and liaison office, FDI reporting, for foreign clients (US first).
 **Landing pages:** `/india-entry-services`, `/indian-subsidiary-registration`, `/company-registration-for-foreigners`, `/fdi-reporting-fcgpr`.
@@ -8,12 +10,12 @@ _Handover written 17 Dec 2026. Statuses as recorded up to 29 Nov 2026 and not re
 ## Campaigns
 | Platform | Campaign (ID) | Budget | Status |
 |---|---|---|---|
-| Google Ads 1859576856 | GADS_Search_IndiaEntry_US_Intent_202612 (24465038588) | ₹1,500/day, 25 Nov to 24 Dec | Enabled 24 Nov. Both Subsidiary RSAs disapproved (government documents policy); Branch-Liaison RSA approved-limited. 0 impressions 25 to 29 Nov |
+| Google Ads 1859576856 | GADS_Search_IndiaEntry_US_Intent_202612 (24465038588) | ₹1,500/day, 25 Nov to 24 Dec | ENABLED but NOT_ELIGIBLE on 17 Dec: all 3 RSAs disapproved (Government documents policy, Oct 2026 update), Branch-Liaison included. 0 impressions 25 Nov to 16 Dec. Ends 24 Dec |
 | Google Ads | Indian Subsidiary Registration (24041435490); India Entry Services (24041435880) | ₹1,000/day each | Paused; July 2026 builds, never served |
-| Meta 152154124583473 | META_Leads_IndiaEntry_US_Founders_202612 (120247551239970449), ads B2 and E2 | ₹2,000/day, ₹60,000 cap | Live 24 Nov; ₹2,035, 276 impressions, 0 leads; stopped 26 Nov (prepaid balance out) |
-| Meta | SIB-05 India Entry (3 ad sets) | CBO ₹4,000/day | Paused 14 Nov (₹6,542, 0 leads in its last week) |
+| Meta 152154124583473 | META_Leads_IndiaEntry_US_Founders_202612 (120247551239970449), ads B2 and E2 | ₹2,000/day, ₹60,000 cap | ACTIVE but not delivering on 17 Dec (account spend limit reached); ₹2,035, 276 impressions, 2 clicks, 0 leads. Will restart when the balance is topped up unless paused |
+| Meta | SIB-05 India Entry (3 ad sets) | CBO ₹4,000/day | Paused 14 Nov. 1 Nov to 14 Nov: ₹18,463, 2 Zoho leads (1 Valid Lead, 1 never worked) |
 | Microsoft 150488150 | 689153594 (new build); 2026 Overseas India Entry Services; 2026 Overseas Indian Subsidiary | ₹5,250/day on each older one | All paused |
-| ChatGPT Ads | India Entry; Indian Subsidiary; Branch & Liaison Office Setup | ₹3,500 + ₹3,500 + ₹500/day | Enabled. No spend since 1 Nov; 5 of 6 Branch & Liaison ads were policy-blocked in October |
+| ChatGPT Ads | India Entry; Indian Subsidiary; Branch & Liaison Office Setup | ₹3,500 + ₹3,500 + ₹500/day | All 3 ENABLED on 17 Dec; ₹0 spend 17 Nov to 16 Dec; 5 of 6 Branch & Liaison ads were policy-blocked in October |
 | LinkedIn 506114635 | None | | Brief ready; images L1 and L2 in Canva design DAHbzy1O8Sw |
 | Email | Zoho Marketing Hub drip plan v1 | | Draft, PR #3 |
 
@@ -30,6 +32,7 @@ _Handover written 17 Dec 2026. Statuses as recorded up to 29 Nov 2026 and not re
 - FDI statements in copy must cite the current FEMA (Non-debt Instruments) Rules, 2019 and the RBI Master Direction on Foreign Investment in India, checked on the day.
 
 ## Open steps
+0. Owner decisions P1 to P6 in `reports/2026-12-17-status-review.md` (pause Meta Founders before top-up, pause ChatGPT India Entry, let Google end 24 Dec plus one appeal, chase unworked leads).
 1. Owner's answers on the round 2 decisions page.
 2. Day-14 kill-rule check, due about 9 Dec, not recorded as done.
 3. Fix or appeal the Google Subsidiary disapprovals.
