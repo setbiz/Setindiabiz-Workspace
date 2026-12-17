@@ -92,4 +92,4 @@ To fix before paid traffic is sent here:
 - Deal `Amount` may include government fees (open question in `shared/business-context.md`), so revenue is an upper bound.
 - "Won" means stages starting W- (W-Login, W-Finance, W-SKV, W-SPI). This assumption is still unconfirmed.
 - Valid Lead is an intermediate status. Some of today's 52 will later move to Lost.
-- `PPC/playbook.md` and the `/ppc-new-campaign` skill named in the project instructions do not exist in the repository. `PPC/CLAUDE.md` was used for the naming convention and rules.
+- `PPC/playbook.md`, named in the project instructions, does not exist in the repository. `PPC/CLAUDE.md` was used for the naming convention and rules.

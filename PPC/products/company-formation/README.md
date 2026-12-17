@@ -38,4 +38,4 @@ Full detail: `reports/2026-12-17-baseline-audit.md`. Plan and targets: `plan.md`
 2. "PPC Accounts and tracking": Meta account spend limit; website form source capture; Google and Microsoft conversion tracking.
 3. Owner decision: how SIB-01 restarts once the spend limit is lifted (plan recommends restarting with qualifying questions on the form).
 4. Sales: 12 leads with no status, created 27 Oct to 25 Nov; 163 Lost leads have no quality reason recorded.
-5. Not in the repository: `PPC/playbook.md` and the `/ppc-new-campaign` skill named in the project instructions.
+5. Not in the repository: `PPC/playbook.md`, named in the project instructions. `PPC/CLAUDE.md` holds the rules. The `/ppc-new-campaign` skill is at `.claude/skills/ppc-new-campaign/`.
